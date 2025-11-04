@@ -1,0 +1,21 @@
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\Control an Elevator.exe
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\Control an Elevator.dll.config
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\Control an Elevator.deps.json
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\Control an Elevator.runtimeconfig.json
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\Control an Elevator.dll
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\Control an Elevator.pdb
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.csproj.AssemblyReference.cache
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control_an_Elevator.Form1.resources
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control_an_Elevator.Properties.Resources.resources
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.csproj.GenerateResource.cache
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.csproj.CoreCompileInputs.cache
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.sourcelink.json
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control .A7C6E589.Up2Date
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.dll
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\refint\Control an Elevator.dll
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.pdb
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\Control an Elevator.genruntimeconfig.cache
+C:\Users\Dennis\Desktop\Elevator-Control-System\Control-an-elevator\obj\Debug\net8.0-windows\ref\Control an Elevator.dll
